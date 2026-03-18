@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">StudentFragments</string>
+    <string name="btn_basic_details">Basic Details</string>
+    <string name="btn_student_marks">Student Marks</string>
+    <string name="title_basic_details">Student Basic Details</string>
+    <string name="title_student_marks">Student Marks</string>
+    
+    <!-- Basic Details Fragment Strings -->
+    <string name="label_name">Name:</string>
+    <string name="label_age">Age:</string>
+    <string name="label_address">Address:</string>
+    
+    <!-- Student Mark Fragment Strings -->
+    <string name="label_marks">Marks (Subject 1, 2, 3):</string>
+    <string name="label_total">Total:</string>
+    <string name="label_grade">Grade:</string>
+    <string name="label_status">Status:</string>
+    
+    <!-- Values -->
+    <string name="val_name">John Doe</string>
+    <string name="val_age">20</string>
+    <string name="val_address">123 College St., University City</string>
+    <string name="val_marks">85, 90, 88</string>
+    <string name="val_total">263</string>
+    <string name="val_grade">A</string>
+    <string name="val_status">Pass</string>
+</resources>
